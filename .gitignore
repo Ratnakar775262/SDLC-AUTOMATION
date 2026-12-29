@@ -1,0 +1,14 @@
+.venv/
+.env
+/data/*
+!/data/.gitkeep
+/output/
+users.json
+users.json.tmp
+users.sqlite3*
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.pytest-tmp-*/
+
+frontend/node_modules/
